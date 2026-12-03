@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo 5 — Lanchonete</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo" >
+    <nav class="topo-interno">
+      <nav class="marca-identidade">
+      <img src="imagens/logo-ceunsp.png" alt="Logo Saudosa Maloca Bar" width="96" height="96">
+      
+    
+      </nav>
+        <p class="marca">Saudosa Maloca Bar</p>
+      <nav class="nav" aria-label="Menu principal">
+        
+    <a href="../Saudosa-Maloca-Bar/index.html" class="btn-topo">Início</a>
+      
+  </nav>
+</nav>
+  </header>
+
+  <div class="h1">
+
+   <br>
+   
+ <h1>FAÇA SEU PEDIDO</h1>
+  <BR>
+    
+
+  </div>
+  <div class="colunas">
+
+    <!-- COLUNA 1: cadastrar pedido -->
+    <div class="cartao">
+      <h2>1. Cadastrar pedido</h2>
+
+      <form id="form-cadastro">
+
+        <label for="nome">Nome do cliente</label>
+        <input type="text" id="nome" placeholder="Ex.: João">
+
+        <label for="lanche">Escolha seu lanche</label>
+        <select id="lanche">
+          <option value="Cachorro Quente">Cachorro Quente</option>
+          <option value="X-Bacon">X-Bacon</option>
+          <option value="X-Burguer">X-Burguer</option>
+          <option value="X-Egg">X-Egg</option>
+          <option value="X-Salada">X-Salada</option>
+          <option value="X-Tudo">X-Tudo</option>
+        </select>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" placeholder="Ex.: Av....">
+
+        <label for="telefone">Telefone para contato</label>
+        <input type="text" id="telefone" placeholder="Ex.: (11) 99999-0000">
+
+        <label for="motivo">Observação do pedido</label>
+        <input type="text" id="motivo" placeholder="Ex.: Sem cebola">
+
+        <button type="submit">Cadastrar</button>
+      </form>
+
+      <p id="aviso" class="aviso"></p>
+    </div>
+
+    <!-- COLUNA 2: consultar pedidos -->
+    <div class="cartao">
+      <h2>2. Consultar</h2>
+
+      <label for="busca">Buscar pelo nome do cliente</label>
+      <input type="text" id="busca" placeholder="Digite para filtrar...">
+
+      <ul id="lista" class="lista"></ul>
+
+      <button type="button" id="apagar-tudo" class="botao-claro">
+        Apagar todos os cadastros
+      </button>
+    </div>
+
+    <!-- COLUNA 3: ficha do cliente -->
+    <div class="cartao" id="ficha" hidden>
+      <h2>3. Ficha de <span id="ficha-nome"></span></h2>
+
+      <p><b>Cliente:</b> <span id="ficha-cliente"></span></p>
+      <p><b>Lanche:</b> <span id="ficha-lanche"></span></p>
+      <p><b>Endereço:</b> <span id="ficha-endereco"></span></p>
+      <p><b>Telefone:</b> <span id="ficha-telefone"></span></p>
+      <p><b>Observação:</b> <span id="ficha-motivo"></span></p>
+
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
